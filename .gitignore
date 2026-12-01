@@ -1,1 +1,5 @@
 /target
+.agent/
+.claude/
+/review/
+/theory/
