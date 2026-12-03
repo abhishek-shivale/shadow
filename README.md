@@ -12,8 +12,8 @@ Each feature builds on the ones before it. Work top to bottom, one row at a time
 
 | # | Feature | Depends on | Done when | Status |
 |---|---------|------------|-----------|--------|
-| 0.1 | In-memory KV: `get` / `put` / `delete` on a `HashMap` | — | Unit tests cover all three operations | 🟡 |
-| 0.2 | Error type (`thiserror`) and `Result`-based API | 0.1 | No `unwrap()` outside tests | ⬜ |
+| 0.1 | In-memory KV: `get` / `put` / `delete` on a `HashMap` | — | Unit tests cover all three operations | ✅ |
+| 0.2 | Error type (`thiserror`) and `Result`-based API | 0.1 | No `unwrap()` outside tests | ✅ |
 | 0.3 | Byte keys and values (`Vec<u8>` / `Bytes`) instead of `String` | 0.1 | Binary keys round-trip in tests | ⬜ |
 | 0.4 | Simple REPL / CLI client (`put k v`, `get k`, `del k`) | 0.1 | Can use the store by hand from a terminal | ⬜ |
 
